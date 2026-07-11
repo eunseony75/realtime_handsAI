@@ -1,0 +1,18 @@
+# Exclude large zip files
+*.zip
+
+# Exclude temp artifact files
+code_artifact*.html
+
+# Exclude unused assets
+bomb.jpg
+bomb2.jpg
+
+# Exclude documentation / assistant logs
+prompt_guide.md
+implementation_plan.md
+walkthrough.md
+
+# OS files
+.DS_Store
+Thumbs.db
